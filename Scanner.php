@@ -17,7 +17,7 @@ if (isset($_POST['manual_id'])) {
             $statusMsg = '✅ Access granted for ' . htmlspecialchars($user['name']) . ' (' . htmlspecialchars($user['event']) . ')';
             $statusType = 'success';
         } else {
-            $statusMsg = '⛔ Not yet approved by admin. Please wait for approval.';
+            $statusMsg = '⛔Not yet approved by admin. Please wait for approval.';
             $statusType = 'warning';
         }
     } else {
